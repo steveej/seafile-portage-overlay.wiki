@@ -1,6 +1,6 @@
-Welcome to the seafile-portage-overlay wiki!
+# seafile-portage-overlay wiki!
 
-# Server Side
+# Server Side Instructions
 
 ## Installation
 ***TODO***
@@ -13,10 +13,13 @@ Welcome to the seafile-portage-overlay wiki!
 ### 3 -> 4
 ***TODO***
 
-# Client Side
+# Client Side Instructions
 
 ## Installation
 ***TODO***
 
 ## Upgrade
 Should not be too special. Still: ***TODO***
+
+## Connecting To A Server
+Link to official docs: ***TODO***
